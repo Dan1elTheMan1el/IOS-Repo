@@ -41,15 +41,15 @@
             "bundleIdentifier": "com.stos.Entitlement",
             "developerName": "hugeBlack",
             "subtitle": "A simple AltSign wrapper app that allows you to enable \"Increased Memory Limit\" to your sideloaded apps without using Xcode",
-            "localizedDescription": "Get More Ram\nA simple StosSign wrapper app that allows you to enable \"Increased Memory Limit\" for your sideloaded apps without using Xcode.\nHow to use\n\nSideload this app\nGo to settings, sign in your account that you used to sign the app you want to enable \"Increased Memory Limit\"\nGo to \"App IDs\" page\nTap Refresh\nTap the app you want to enable \"Increased Memory Limit\"\nTap \"Add Increased Memory Limit\"\nReinstall the app from SideStore/AltStore\nCheck if you have \"Increased Memory Limit\"\n\nCredits\nStossy11 - For StosSign.\nSideStore -\u00a0Anisette Data fetching codes are stolen from SideStore",
+            "localizedDescription": "Get More Ram\nA simple SideSign wrapper app that allows you to enable \"Increased Memory Limit\" for your sideloaded apps without using Xcode.\nHow to use\n\nSideload this app\nGo to settings, sign in your account that you used to sign the app you want to enable \"Increased Memory Limit\"\nGo to \"App IDs\" page\nTap Refresh\nTap the app you want to enable \"Increased Memory Limit\"\nTap \"Add Increased Memory Limit\"\nReinstall the app from SideStore/AltStore\nCheck if you have \"Increased Memory Limit\"\n\nCredits\nSideStore - For SideSign.\nStossy11 - For the original StosSign integration.",
             "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/empty.png",
             "versions": [
                 {
                     "version": "nightly",
-                    "date": "2026-09-12T14:39:53Z",
+                    "date": "2026-11-27T16:35:48Z",
                     "localizedDescription": "This is a nightly release created automatically with GitHub Actions workflow.",
                     "downloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
-                    "size": 2305445
+                    "size": 2449921
                 }
             ]
         },
@@ -338,10 +338,10 @@
             "versions": [
                 {
                     "version": "nightly",
-                    "date": "2026-11-20T15:07:22Z",
-                    "localizedDescription": "Commit: b0f53e8934df325970e9b6ff52932a43b585c424\nMessage: fix build\nThis is a nightly release created automatically with GitHub Actions workflow.",
+                    "date": "2026-11-27T08:54:37Z",
+                    "localizedDescription": "Commit: f7965ef83fe281f008de180c2ac4a90f093451f9\nMessage: Fix Launch App Intent open-url parameter handling\nThis is a nightly release created automatically with GitHub Actions workflow.",
                     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-                    "size": 23997201
+                    "size": 23997759
                 },
                 {
                     "version": "3.8.0",
