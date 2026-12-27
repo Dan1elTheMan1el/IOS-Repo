@@ -668,6 +668,13 @@
             "iconURL": "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/scrapedIcons/com.baconmania.jessi.png",
             "versions": [
                 {
+                    "version": "1.2.1",
+                    "date": "2026-12-26T10:53:20Z",
+                    "localizedDescription": "Changelog:\n\nFixed issue #37\nFixed iOS 14 support\nAdded optional anonymous analytics reporting\n",
+                    "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2.1/JESSI.ipa",
+                    "size": 19092560
+                },
+                {
                     "version": "1.2",
                     "date": "2026-12-24T19:53:41Z",
                     "localizedDescription": "Changelogs:\n\nJVM's can now run in a separate process on jailed devices, so the app doesn't close after stopping a server or installing forge/neoforge\nSignificantly improved performance by switching from Serial GC to G1GC\nSupport for PumpkinMC and Eaglercraft\nAutomatic server backups\nJESSI Pro beta (Tunneling and Cloud Backups)\nSeveral bugfixes and minor improvements\n",
@@ -726,7 +733,7 @@
                 {
                     "version": "super-beta",
                     "date": "2026-02-23T20:08:22Z",
-                    "localizedDescription": "latest beta build\nautomatically built from main.\ncommit: f27face8efe623dea1d7f1721430e26be229f3cd\nrun: #66\nchanges\n\nfix iOS 14 support (f27face)\nupdate readme again (a72ae31)\nayo codex who told you to change the readme (cac67d5)\nfix issue #36 (c5cfdc3)\nfix playerdata saving issues (8cf403a)\njessi pro cloud backups (f978ed3)\nautomatic backups (a553fda)\nreplace dots with dots (3c013b2)\nserial gc vs g1 toggle (15aaa30)\nfix build and remove netanyahu (98da3db)\nconsole logging optimizations and remove redundant metadata writes (03c14f5)\nJESSI Pro improvements (107926d)\nswitch from serial gc to g1 (epic performance improvements) (e254305)\ncustom name support (708d24d)\nfix keepalive with jessi pro (1d73513)\nadd disclaimer (97b5109)\njessi pro tunnels (17ecbd2)\nduo support workaround (4570775)\npreliminary JESSI Pro shit (c8a27f9)\nmfw I forget to add /logs to gitignore (95fb5c7)\n\n\ninstall\ntrollstore\nhttps://github.com/Baconium/JESSI/releases/download/super-beta/JESSI.ipa\naltstore or any other sideloading platform\nimport the .ipa directly from this release page.",
+                    "localizedDescription": "latest beta build\nautomatically built from main.\ncommit: 0d0b5980aa0257997d0bd8eb4ecd1c660aafb755\nrun: #68\nchanges\n\nif gpt touches my shit one more time I'm gonna cancel my sub I swear to fuck (0d0b598)\nadd anonymous analytics (6728b1b)\nme when curly brace (43bf1fe)\nfix loopback shit (a6aa5d2)\nfix iOS 14 support (f27face)\nupdate readme again (a72ae31)\nayo codex who told you to change the readme (cac67d5)\nfix issue #36 (c5cfdc3)\nfix playerdata saving issues (8cf403a)\njessi pro cloud backups (f978ed3)\nautomatic backups (a553fda)\nreplace dots with dots (3c013b2)\nserial gc vs g1 toggle (15aaa30)\nfix build and remove netanyahu (98da3db)\nconsole logging optimizations and remove redundant metadata writes (03c14f5)\nJESSI Pro improvements (107926d)\nswitch from serial gc to g1 (epic performance improvements) (e254305)\ncustom name support (708d24d)\nfix keepalive with jessi pro (1d73513)\nadd disclaimer (97b5109)\n\n\ninstall\ntrollstore\nhttps://github.com/Baconium/JESSI/releases/download/super-beta/JESSI.ipa\naltstore or any other sideloading platform\nimport the .ipa directly from this release page.",
                     "downloadURL": "https://github.com/Baconium/JESSI/releases/download/super-beta/JESSI-1.ipa",
                     "size": 7931849
                 },
