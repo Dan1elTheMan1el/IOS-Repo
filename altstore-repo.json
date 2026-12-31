@@ -346,9 +346,9 @@
                 {
                     "version": "nightly",
                     "date": "2026-12-27T13:27:13Z",
-                    "localizedDescription": "Commit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\nThis is a nightly release created automatically with GitHub Actions workflow.",
+                    "localizedDescription": "\n[!NOTE]\nLiveContainer+SideStore ipa has been updated to fix the signing in issue\nThe fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\n\nCommit: 527ea7ec64b4a2ac9de4016cc7d20969a32e81f1\nMessage: allow add-on to set badge for a tab\nThis is a nightly release created automatically with GitHub Actions workflow.",
                     "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-                    "size": 22045396
+                    "size": 22123736
                 },
                 {
                     "version": "3.8.0",
